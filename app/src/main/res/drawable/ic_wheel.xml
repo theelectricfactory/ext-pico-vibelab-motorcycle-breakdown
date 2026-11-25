@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- From the app's design: wheel. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <path
+        android:pathData="M24.5 14C24.5 19.799 19.799 24.5 14 24.5C8.20101 24.5 3.5 19.799 3.5 14C3.5 8.20101 8.20101 3.5 14 3.5C19.799 3.5 24.5 8.20101 24.5 14Z"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M16.9167 14C16.9167 15.6108 15.6108 16.9167 14 16.9167C12.3892 16.9167 11.0833 15.6108 11.0833 14C11.0833 12.3892 12.3892 11.0833 14 11.0833C15.6108 11.0833 16.9167 12.3892 16.9167 14Z"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M14 3.5V11.0833M14 16.9167V24.5M3.5 14H11.0833M16.9167 14H24.5"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

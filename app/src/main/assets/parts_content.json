@@ -1,0 +1,434 @@
+{
+  "systems": [
+    {
+      "id": "BODY",
+      "eyebrow": "BODY",
+      "parts": [
+        {
+          "node": "Front_Fender",
+          "name": "Front fender",
+          "whatItDoes": "Stops the front wheel throwing water, mud and stones up at the engine and the rider.",
+          "madeOf": "Pressed steel, painted",
+          "didYouKnow": "British riders call it a mudguard; Americans call it a fender.",
+          "quiz": {
+            "question": "What does the front fender stop?",
+            "options": [
+              "The wheel turning too fast",
+              "Water and mud flying up"
+            ],
+            "answer": 1,
+            "ifWrong": "It catches the spray the spinning wheel throws up."
+          }
+        },
+        {
+          "node": "Fuel_Tank",
+          "name": "Fuel tank",
+          "whatItDoes": "Holds the petrol and feeds it down to the engine by gravity. It's also where the rider grips the bike with their knees.",
+          "madeOf": "Pressed steel, painted",
+          "didYouKnow": "The dents on the sides of many classic tanks are knee recesses, so the rider can hold the bike with their legs.",
+          "quiz": {
+            "question": "How does petrol get from the tank to the engine?",
+            "options": [
+              "The rider pumps it by hand",
+              "It flows down by gravity"
+            ],
+            "answer": 1,
+            "ifWrong": "The tank sits above the engine, so the fuel simply runs downhill."
+          }
+        },
+        {
+          "node": "Rear_Fender",
+          "name": "Rear fender",
+          "whatItDoes": "Covers the rear wheel and keeps road spray off the rider.",
+          "madeOf": "Pressed steel, painted",
+          "didYouKnow": "Without it, a wet road would throw a stripe of water and mud straight up the rider's back.",
+          "quiz": {
+            "question": "Who does the rear fender protect most?",
+            "options": [
+              "The rider",
+              "The engine"
+            ],
+            "answer": 0,
+            "ifWrong": "It stops the rear wheel throwing spray up the rider's back."
+          }
+        },
+        {
+          "node": "Seat",
+          "name": "Seat",
+          "whatItDoes": "Carries the rider, and a passenger behind them.",
+          "madeOf": "Foam over a steel base, covered in vinyl or leather",
+          "didYouKnow": "Early motorcycles had small bicycle-style saddles with springs underneath.",
+          "quiz": {
+            "question": "How many people is this seat made for?",
+            "options": [
+              "Two: a rider and a passenger",
+              "Just the rider"
+            ],
+            "answer": 0,
+            "ifWrong": "It's a long seat, built for a passenger behind the rider."
+          }
+        },
+        {
+          "node": "Side_Covers",
+          "name": "Side covers",
+          "whatItDoes": "Cover the space under the seat and around the frame, protecting the wiring and other parts from rain and dirt.",
+          "madeOf": "Pressed steel, painted",
+          "didYouKnow": "On many classic bikes, a side cover also hides a small tool kit for roadside repairs.",
+          "quiz": {
+            "question": "What do the side covers protect?",
+            "options": [
+              "The parts tucked inside the frame",
+              "The rider's legs"
+            ],
+            "answer": 0,
+            "ifWrong": "They keep rain and dirt off the parts hidden inside the frame."
+          }
+        }
+      ]
+    },
+    {
+      "id": "FRAME_SUSPENSION",
+      "eyebrow": "FRAME AND SUSPENSION",
+      "parts": [
+        {
+          "node": "Crash_Bar",
+          "name": "Crash bar",
+          "whatItDoes": "Protects the engine, and the rider's legs, if the bike falls over.",
+          "madeOf": "Bent steel tube",
+          "didYouKnow": "Riders also call them engine guards.",
+          "quiz": {
+            "question": "When does the crash bar do its job?",
+            "options": [
+              "When the bike falls over",
+              "When the engine gets too hot"
+            ],
+            "answer": 0,
+            "ifWrong": "It touches the ground first if the bike tips over, keeping the engine clear."
+          }
+        },
+        {
+          "node": "Footpegs_Kickstand",
+          "name": "Footpegs and kickstand",
+          "whatItDoes": "The footpegs hold the rider's and passenger's feet while riding. The kickstand flips down to hold the bike upright when it's parked.",
+          "madeOf": "Steel, with rubber pads on the footpegs",
+          "didYouKnow": "In many countries the kickstand is called a side stand. Some bikes also have a centre stand, which lifts the rear wheel off the ground.",
+          "quiz": {
+            "question": "What does the kickstand do?",
+            "options": [
+              "Starts the engine",
+              "Holds the bike up when it's parked"
+            ],
+            "answer": 1,
+            "ifWrong": "It flips down to prop the bike upright. Starting the engine is a different lever, the kick-start."
+          }
+        },
+        {
+          "node": "Frame",
+          "name": "Frame",
+          "whatItDoes": "The skeleton of the bike. Every other part bolts onto it, and it keeps the wheels lined up.",
+          "madeOf": "Steel tubes, bent and welded",
+          "didYouKnow": "A frame like this is called a cradle frame, because its lower tubes cradle the engine underneath.",
+          "quiz": {
+            "question": "What is the frame's main job?",
+            "options": [
+              "Holding every other part together",
+              "Storing the fuel"
+            ],
+            "answer": 0,
+            "ifWrong": "The frame is the skeleton: every other part bolts onto it."
+          }
+        },
+        {
+          "node": "Front_Fork",
+          "name": "Front fork",
+          "whatItDoes": "Holds the front wheel, lets it steer, and soaks up bumps through the springs on each leg.",
+          "madeOf": "Steel, with coil springs",
+          "didYouKnow": "Before suspension like this, riders felt every bump of the road through the handlebar.",
+          "quiz": {
+            "question": "What do the springs on the fork do?",
+            "options": [
+              "Make the bike go faster",
+              "Soak up bumps"
+            ],
+            "answer": 1,
+            "ifWrong": "The springs squash over bumps so the rider doesn't feel every one."
+          }
+        },
+        {
+          "node": "Rear_Shocks",
+          "name": "Rear shocks",
+          "whatItDoes": "Let the rear wheel move up and down over bumps, keeping the tyre on the road.",
+          "madeOf": "Steel springs around a tube filled with oil",
+          "didYouKnow": "Without the oil inside, the bike would keep bouncing like a pogo stick after every bump.",
+          "quiz": {
+            "question": "What's inside the rear shocks, as well as a spring?",
+            "options": [
+              "Petrol",
+              "Oil"
+            ],
+            "answer": 1,
+            "ifWrong": "The oil slows the spring down so the bike doesn't keep bouncing."
+          }
+        },
+        {
+          "node": "Swingarm",
+          "name": "Swingarm",
+          "whatItDoes": "Holds the rear wheel and pivots up and down, so the rear shocks can do their job.",
+          "madeOf": "Steel tube",
+          "didYouKnow": "It's called a swingarm because it literally swings around a single pivot behind the engine.",
+          "quiz": {
+            "question": "How does the swingarm move?",
+            "options": [
+              "It pivots up and down",
+              "It slides forwards and back"
+            ],
+            "answer": 0,
+            "ifWrong": "It swings around a single pivot point behind the engine."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ENGINE_DRIVE",
+      "eyebrow": "ENGINE AND DRIVE",
+      "parts": [
+        {
+          "node": "Carburetor_Air_Filter",
+          "name": "Carburettor and air filter",
+          "whatItDoes": "The air filter cleans the air going into the engine. The carburettor mixes that air with petrol in just the right amount, so the engine can burn it.",
+          "madeOf": "Aluminium carburettor; paper or foam filter in a metal housing",
+          "didYouKnow": "An engine needs around 14 parts of air for every 1 part of petrol to burn its fuel properly.",
+          "quiz": {
+            "question": "What does the air filter keep out of the engine?",
+            "options": [
+              "Dust and dirt",
+              "Petrol"
+            ],
+            "answer": 0,
+            "ifWrong": "It cleans the air before it reaches the engine. The petrol is supposed to get in."
+          }
+        },
+        {
+          "node": "Chain_Guard",
+          "name": "Chain guard",
+          "whatItDoes": "Covers the top of the chain, keeping oil off the rider and stopping clothes from getting caught.",
+          "madeOf": "Pressed steel",
+          "didYouKnow": "It's there as much for the rider's trousers as for the chain.",
+          "quiz": {
+            "question": "What does the chain guard protect?",
+            "options": [
+              "The engine, from rain",
+              "The rider's clothes, from the chain"
+            ],
+            "answer": 1,
+            "ifWrong": "It covers the chain so oil and moving links stay away from the rider."
+          }
+        },
+        {
+          "node": "Chain_Sprockets",
+          "name": "Chain and sprockets",
+          "whatItDoes": "Carries the engine's power to the rear wheel: a small sprocket at the engine pulls the chain, which turns a bigger sprocket on the wheel.",
+          "madeOf": "Hardened steel",
+          "didYouKnow": "A chain slowly stretches with use, so riders check and adjust its slack regularly.",
+          "quiz": {
+            "question": "What connects the engine to the rear wheel?",
+            "options": [
+              "The chain",
+              "The exhaust"
+            ],
+            "answer": 0,
+            "ifWrong": "The engine turns the chain, and the chain turns the rear wheel."
+          }
+        },
+        {
+          "node": "Engine",
+          "name": "Engine",
+          "whatItDoes": "Burns petrol and air to turn the crankshaft, which drives the rear wheel. The fins cool it in the passing air.",
+          "madeOf": "Aluminium and cast iron",
+          "didYouKnow": "A single-cylinder engine fires once every two turns of the crankshaft, which gives classic bikes their deep thump.",
+          "quiz": {
+            "question": "What kind of engine is this?",
+            "options": [
+              "Single-cylinder",
+              "Twin-cylinder"
+            ],
+            "answer": 0,
+            "ifWrong": "It has one cylinder: one piston moving up and down inside it."
+          }
+        },
+        {
+          "node": "Exhaust",
+          "name": "Exhaust",
+          "whatItDoes": "Carries the hot, burnt gases away from the engine. The silencer at its end makes them quieter.",
+          "madeOf": "Plated steel",
+          "didYouKnow": "After a ride, the exhaust pipe can be hot enough to cook an egg on.",
+          "quiz": {
+            "question": "Where does the silencer sit?",
+            "options": [
+              "Inside the engine",
+              "At the end of the exhaust"
+            ],
+            "answer": 1,
+            "ifWrong": "The silencer is the wider section at the very end of the pipe."
+          }
+        }
+      ]
+    },
+    {
+      "id": "WHEELS_BRAKES",
+      "eyebrow": "WHEELS AND BRAKES",
+      "parts": [
+        {
+          "node": "Front_Brake",
+          "name": "Front brake",
+          "whatItDoes": "Slows the front wheel when the rider squeezes the right lever. Brake shoes inside the hub press against the turning drum.",
+          "madeOf": "Steel drum, brake shoes with a friction lining",
+          "didYouKnow": "The front brake does most of the stopping, because the bike's weight shifts forward when it slows down.",
+          "quiz": {
+            "question": "Which brake does most of the stopping?",
+            "options": [
+              "The front",
+              "The rear"
+            ],
+            "answer": 0,
+            "ifWrong": "When a bike slows, its weight shifts forward, so the front brake does most of the work."
+          }
+        },
+        {
+          "node": "Front_Wheel",
+          "name": "Front wheel",
+          "whatItDoes": "Steers the bike and grips the road, with the front brake built into its hub.",
+          "madeOf": "Steel rim and spokes, rubber tyre",
+          "didYouKnow": "Spoked wheels flex slightly, which helps them absorb bumps. That's why off-road bikes still use them.",
+          "quiz": {
+            "question": "What are the thin metal rods in the wheel called?",
+            "options": [
+              "Spokes",
+              "Forks"
+            ],
+            "answer": 0,
+            "ifWrong": "The spokes connect the hub to the rim and hold the wheel's shape."
+          }
+        },
+        {
+          "node": "Rear_Brake",
+          "name": "Rear brake",
+          "whatItDoes": "Slows the rear wheel when the rider presses a pedal with their right foot.",
+          "madeOf": "Steel drum, brake shoes with a friction lining",
+          "didYouKnow": "A drum brake pushes outwards from inside the wheel; a disc brake does the opposite, squeezing a disc from both sides.",
+          "quiz": {
+            "question": "How does the rider work the rear brake?",
+            "options": [
+              "With the left lever",
+              "With their foot"
+            ],
+            "answer": 1,
+            "ifWrong": "It's worked by a foot pedal. The left lever is the clutch."
+          }
+        },
+        {
+          "node": "Rear_Wheel",
+          "name": "Rear wheel",
+          "whatItDoes": "Drives the bike forward, turned by the chain, with the rear brake built into its hub.",
+          "madeOf": "Steel rim and spokes, rubber tyre",
+          "didYouKnow": "The grooves in a tyre's tread aren't for grip on dry roads: they're there to clear water out of the way.",
+          "quiz": {
+            "question": "What turns the rear wheel?",
+            "options": [
+              "The front wheel",
+              "The chain from the engine"
+            ],
+            "answer": 1,
+            "ifWrong": "The engine drives the chain, and the chain turns the rear wheel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "CONTROLS_LIGHTS",
+      "eyebrow": "CONTROLS AND LIGHTS",
+      "parts": [
+        {
+          "node": "Handlebar",
+          "name": "Handlebar",
+          "whatItDoes": "Steers the bike and carries the rider's controls: the right grip twists to speed up, the right lever works the front brake, and the left lever works the clutch, used to change gear.",
+          "madeOf": "Steel tube, aluminium levers, rubber grips",
+          "didYouKnow": "On most motorcycles, the throttle isn't a lever at all: it's the twisting right grip.",
+          "quiz": {
+            "question": "How does the rider speed up?",
+            "options": [
+              "By squeezing the left lever",
+              "By twisting the right grip"
+            ],
+            "answer": 1,
+            "ifWrong": "The right grip is the throttle; the left lever is the clutch."
+          }
+        },
+        {
+          "node": "Headlight",
+          "name": "Headlight",
+          "whatItDoes": "Lights the road ahead and makes the bike visible to others.",
+          "madeOf": "Steel shell, glass lens, reflector and bulb",
+          "didYouKnow": "On its own the bulb would light everything weakly; the curved reflector behind it turns that glow into a beam.",
+          "quiz": {
+            "question": "What turns the bulb's glow into a beam?",
+            "options": [
+              "The colour of the bulb",
+              "The curved reflector behind it"
+            ],
+            "answer": 1,
+            "ifWrong": "The reflector gathers the light and points it forward."
+          }
+        },
+        {
+          "node": "Mirrors",
+          "name": "Mirrors",
+          "whatItDoes": "Let the rider see what's behind without turning their head.",
+          "madeOf": "Chrome-plated steel and glass",
+          "didYouKnow": "A slightly curved mirror shows a wider view, but makes things behind look further away than they really are.",
+          "quiz": {
+            "question": "What are the mirrors for?",
+            "options": [
+              "Reflecting light at night",
+              "Seeing behind without turning around"
+            ],
+            "answer": 1,
+            "ifWrong": "They let the rider check behind while keeping their eyes forward."
+          }
+        },
+        {
+          "node": "Speedometer",
+          "name": "Speedometer",
+          "whatItDoes": "Shows how fast the bike is going, and counts the total distance it has travelled.",
+          "madeOf": "Metal case, glass face, needle and dial",
+          "didYouKnow": "On classic bikes, a spinning cable from the front wheel turns a magnet inside the speedometer, which pulls the needle round.",
+          "quiz": {
+            "question": "What does the speedometer show?",
+            "options": [
+              "How fast the bike is going",
+              "How much fuel is left"
+            ],
+            "answer": 0,
+            "ifWrong": "It shows speed, and also counts the distance travelled."
+          }
+        },
+        {
+          "node": "Tail_Light_Signals",
+          "name": "Tail light and signals",
+          "whatItDoes": "The tail light glows red at the back and brightens when the rider brakes. The signals flash to show which way the rider is turning.",
+          "madeOf": "Plastic lenses and bulbs, on a steel bracket",
+          "didYouKnow": "On many classic bikes, one bulb does two jobs: a dim filament for the tail light and a bright one for braking.",
+          "quiz": {
+            "question": "What do the flashing signals show?",
+            "options": [
+              "Which way the rider is turning",
+              "How fast the bike is going"
+            ],
+            "answer": 0,
+            "ifWrong": "They flash on the left or right to show where the bike is about to turn."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding: the whole bike turning, as an arrow going round. Gold stroke. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M31 11.9A14 14 0 1 1 17 11.9"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M11 8.5L17 11.9L13.6 17.9"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M24 20A4 4 0 1 1 24 28A4 4 0 1 1 24 20Z"
+        android:fillColor="#D9B670" />
+</vector>

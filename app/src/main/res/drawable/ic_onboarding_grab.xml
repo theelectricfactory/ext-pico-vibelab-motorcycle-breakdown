@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding: a part carried over to its ghost, drawn as corner marks. Gold stroke. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M6 26h14v14h-14Z"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M28 12v-4h4M38 8h4v4M42 18v4h-4M32 22h-4v-4"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M13 22Q14 11 24 14M20 10.5L24 14L20 17.5"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding: a part growing outward toward all four corners. Gold stroke. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M18 18h12v12h-12Z"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M14 14L6 6M6 13V6H13M34 14L42 6M35 6H42V13M14 34L6 42M6 35V42H13M34 34L42 42M42 35V42H35"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

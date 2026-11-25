@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A gear, drawn in the stroke style of the design's chevrons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <path
+        android:pathData="M21.92 10.90L25.32 11.98L25.32 16.02L21.92 17.10L21.79 17.41L23.43 20.58L20.58 23.43L17.41 21.79L17.10 21.92L16.02 25.32L11.98 25.32L10.90 21.92L10.59 21.79L7.42 23.43L4.57 20.58L6.21 17.41L6.08 17.10L2.68 16.02L2.68 11.98L6.08 10.90L6.21 10.59L4.57 7.42L7.42 4.57L10.59 6.21L10.90 6.08L11.98 2.68L16.02 2.68L17.10 6.08L17.41 6.21L20.58 4.57L23.43 7.42L21.79 10.59Z"
+        android:strokeColor="#BDB4A2"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M14 10.5A3.5 3.5 0 1 1 14 17.5A3.5 3.5 0 1 1 14 10.5Z"
+        android:strokeColor="#BDB4A2"
+        android:strokeWidth="2" />
+</vector>

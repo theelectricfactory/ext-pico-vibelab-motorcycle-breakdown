@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- From the app's design: engine. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <path
+        android:pathData="M4.66667 11.6667H7V9.33333H10.5V7H17.5V9.33333H21L23.3333 11.6667H24.5V18.6667H23.3333L21 21H10.5L8.16667 18.6667H7V16.3333H4.66667V11.6667Z"
+        android:strokeColor="#EED7A0"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M2.33333 12.8333V17.5"
+        android:strokeColor="#EED7A0"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

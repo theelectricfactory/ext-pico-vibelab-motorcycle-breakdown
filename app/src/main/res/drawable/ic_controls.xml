@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- From the app's design: controls. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <path
+        android:pathData="M4.66667 8.16667H23.3333M4.66667 14H23.3333M4.66667 19.8333H23.3333"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M10.5 10.5C11.7887 10.5 12.8333 9.45533 12.8333 8.16667C12.8333 6.878 11.7887 5.83333 10.5 5.83333C9.21134 5.83333 8.16667 6.878 8.16667 8.16667C8.16667 9.45533 9.21134 10.5 10.5 10.5Z"
+        android:fillColor="#2A251E"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M17.5 16.3333C18.7887 16.3333 19.8333 15.2887 19.8333 14C19.8333 12.7113 18.7887 11.6667 17.5 11.6667C16.2113 11.6667 15.1667 12.7113 15.1667 14C15.1667 15.2887 16.2113 16.3333 17.5 16.3333Z"
+        android:fillColor="#2A251E"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M8.16667 22.1667C9.45533 22.1667 10.5 21.122 10.5 19.8333C10.5 18.5447 9.45533 17.5 8.16667 17.5C6.878 17.5 5.83333 18.5447 5.83333 19.8333C5.83333 21.122 6.878 22.1667 8.16667 22.1667Z"
+        android:fillColor="#2A251E"
+        android:strokeColor="#D9B670"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

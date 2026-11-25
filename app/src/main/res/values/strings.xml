@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Motorcycle Breakdown</string>
+
+    <!-- Parts panel -->
+    <string name="parts_title">Parts</string>
+    <string name="parts_progress">%1$d of %2$d parts explored</string>
+    <string name="view_exploded">Exploded</string>
+    <string name="view_assembled">Assembled</string>
+    <string name="system_body">Body</string>
+    <string name="system_frame_suspension">Frame and Suspension</string>
+    <string name="system_engine_drive">Engine and Drive</string>
+    <string name="system_wheels_brakes">Wheels and Brakes</string>
+    <string name="system_controls_lights">Controls and Lights</string>
+
+    <!-- Info panel -->
+    <string name="info_title">Info</string>
+    <string name="info_empty">Pick a part to see it up close.</string>
+    <string name="info_what_it_does">What it does</string>
+    <string name="info_made_of">Made of</string>
+    <string name="info_did_you_know">Did you know?</string>
+    <string name="quiz_title">Test your knowledge</string>
+    <string name="quiz_correct">Correct!</string>
+    <string name="quiz_incorrect">Incorrect. Try again.</string>
+
+    <!-- Complete panel -->
+    <string name="complete_title">Exploration\ncomplete.</string>
+    <string name="complete_restart">Restart Experience</string>
+
+    <!-- Quit, always in view -->
+    <string name="quit">Quit</string>
+    <string name="quit_confirm">Tap again to quit</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_open">Open settings</string>
+    <string name="settings_back">Back</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_sound">Sound</string>
+    <string name="settings_music">Background music</string>
+    <string name="settings_sound_effects">Sound effects</string>
+    <string name="settings_view">View</string>
+    <string name="settings_background">Virtual background</string>
+    <string name="settings_help">Help</string>
+    <string name="settings_instructions">Show instructions</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Start exploring</string>
+    <string name="onboarding_pick_title">Pick a part</string>
+    <string name="onboarding_pick_body">With the bike exploded, select any part on it, or choose one in the Parts panel. It floats up close so you can study it.</string>
+    <string name="onboarding_grab_title">Move it and put it back</string>
+    <string name="onboarding_grab_body">Grab the part up close to move it around. A see-through gold copy of it in the bike shows where it belongs: bring the part there until the copy lights up, then let go.</string>
+    <string name="onboarding_scale_title">Make it bigger</string>
+    <string name="onboarding_scale_body">Grab the part up close with both hands, then pull them apart to make it bigger, or bring them together to make it smaller.</string>
+    <string name="onboarding_bike_title">See the whole bike</string>
+    <string name="onboarding_bike_body">Exploded or assembled, grab the bike anywhere and move sideways to turn it, or grab it with both hands to resize it. Switch between the two in the Parts panel.</string>
+</resources>

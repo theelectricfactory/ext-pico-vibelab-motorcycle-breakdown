@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- From the app's design: bulb. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <path
+        android:pathData="M10.5 21H17.5M11.6667 24.5H16.3333M14 3.5C12.5102 3.49069 11.0562 3.95696 9.84966 4.831C8.64311 5.70504 7.7469 6.94125 7.2914 8.35978C6.83591 9.77831 6.8449 11.3052 7.31706 12.7182C7.78921 14.1313 8.69991 15.3569 9.91667 16.2167C10.6167 16.8 11.0833 17.6167 11.0833 18.55V18.6667H16.9167V18.55C16.9167 17.6167 17.3833 16.8 18.0833 16.2167C19.3001 15.3569 20.2108 14.1313 20.6829 12.7182C21.1551 11.3052 21.1641 9.77831 20.7086 8.35978C20.2531 6.94125 19.3569 5.70504 18.1503 4.831C16.9438 3.95696 15.4898 3.49069 14 3.5Z"
+        android:strokeColor="#EED7A0"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

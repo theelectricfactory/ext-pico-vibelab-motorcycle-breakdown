@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">摩托车拆解</string>
+
+    <!-- Parts panel -->
+    <string name="parts_title">部件</string>
+    <string name="parts_progress">已探索 %1$d / %2$d 个部件</string>
+    <string name="view_exploded">分解</string>
+    <string name="view_assembled">组装</string>
+    <string name="system_body">车身</string>
+    <string name="system_frame_suspension">车架与悬挂</string>
+    <string name="system_engine_drive">发动机与传动</string>
+    <string name="system_wheels_brakes">车轮与制动</string>
+    <string name="system_controls_lights">操控与灯光</string>
+
+    <!-- Info panel -->
+    <string name="info_title">信息</string>
+    <string name="info_empty">选择一个部件，近距离查看。</string>
+    <string name="info_what_it_does">作用</string>
+    <string name="info_made_of">材料</string>
+    <string name="info_did_you_know">你知道吗？</string>
+    <string name="quiz_title">小测验</string>
+    <string name="quiz_correct">回答正确！</string>
+    <string name="quiz_incorrect">回答错误，再试一次。</string>
+
+    <!-- Complete panel -->
+    <string name="complete_title">探索完成！</string>
+    <string name="complete_restart">重新开始体验</string>
+
+    <!-- Quit, always in view -->
+    <string name="quit">退出</string>
+    <string name="quit_confirm">再次点击退出</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="settings_open">打开设置</string>
+    <string name="settings_back">返回</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_sound">声音</string>
+    <string name="settings_music">背景音乐</string>
+    <string name="settings_sound_effects">音效</string>
+    <string name="settings_view">显示</string>
+    <string name="settings_background">虚拟背景</string>
+    <string name="settings_help">帮助</string>
+    <string name="settings_instructions">查看操作说明</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">跳过</string>
+    <string name="onboarding_next">下一步</string>
+    <string name="onboarding_start">开始探索</string>
+    <string name="onboarding_pick_title">选择部件</string>
+    <string name="onboarding_pick_body">在分解状态下，选择摩托车上的任意部件，或在“部件”面板中选择。部件会飘到你面前，方便你仔细查看。</string>
+    <string name="onboarding_grab_title">移动并装回部件</string>
+    <string name="onboarding_grab_body">抓住面前的部件即可移动它。车上有一个金色的半透明部件，标出它原来的位置：把部件移过去，等金色部件亮起后松开，就能装回去。</string>
+    <string name="onboarding_scale_title">放大部件</string>
+    <string name="onboarding_scale_body">用双手同时抓住面前的部件，向外拉开可以放大，向内靠拢可以缩小。</string>
+    <string name="onboarding_bike_title">查看整车</string>
+    <string name="onboarding_bike_body">无论分解还是组装，抓住摩托车任意位置并左右移动即可转动整车，用双手同时抓住可以缩放整车。在“部件”面板中可以切换“分解”和“组装”。</string>
+</resources>
