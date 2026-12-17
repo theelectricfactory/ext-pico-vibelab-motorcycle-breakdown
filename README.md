@@ -8,6 +8,28 @@ close to read what it does and what it is made of, answers a short quiz, and put
 the bike. The whole bike can also be turned, resized and shown exploded or assembled. The interface
 is available in English and Chinese.
 
+Motorcycle Breakdown is made to be published on **PICO VibeLab**.
+
+### Features
+
+- **25 parts in five systems:** body, frame and suspension, engine and drive, wheels and brakes,
+  controls and lights. A progress counter shows how many parts have been explored.
+- **Pick a part** from the parts panel or by tapping it on the bike. It floats up close and spins
+  while the info panel shows what it does, what it is made of, a fact about it and a two-option quiz.
+- **Hands-on parts:** grab the part to move it, scale it with both controllers, and send it back by
+  dropping it on its gold outline in the bike.
+- **The whole bike:** show it exploded or assembled, turn it by holding and sweeping sideways, and
+  scale it with both controllers.
+- **Controllers only, everything on the trigger:** a tap selects, holding grabs and moves, holding
+  with both controllers scales.
+- **Virtual backdrop:** an optional studio-style surrounding that hides the room; the metal parts
+  then reflect it.
+- **Step-by-step instructions** that open on their own the first time, and again from the settings.
+- **Settings:** language (English or Chinese, following the device until one is picked), music,
+  sound effects, backdrop and instructions.
+- **Quit** stays in view below the parts panel, and asks for a second tap before closing the app.
+- **An ending** once every part has been explored, with a way to start over.
+
 ## Tech Stack
 
 ### Platform
@@ -36,7 +58,7 @@ is available in English and Chinese.
 | | |
 |---|---|
 | Gradle | 8.13 (wrapper included) |
-| Android Gradle Plugin | 8.11.2 |
+| Android Gradle Plugin | 8.13.2 |
 | Java | 11 (source and target compatibility) |
 | compileSdk / minSdk / targetSdk | 35 / 35 / 35 |
 | ABI | `arm64-v8a` |
@@ -56,8 +78,7 @@ Claude Opus 5.5 (Anthropic)
 
 ## Requirements and Setup
 
-- PICO Spatial SDK 6.2 installed
-- JDK 17 or newer, to run the Android Gradle Plugin 8.x (the code itself targets Java 11)
+- JDK 17 or newer, to run the Android Gradle Plugin 8.13 (the code itself targets Java 11)
 - Android SDK with API level 35
 - A PICO headset running PICO OS 6, or the PICO emulator
 - Recommended: the PICO CLI (`npm install -g @picoxr/pico-cli`), to run the PICO emulator and install
@@ -69,14 +90,28 @@ Create a `local.properties` file in the project root that points to your Android
 sdk.dir=/path/to/Android/sdk
 ```
 
+The PICO Spatial SDK needs no separate installation: Gradle downloads it from the public
+Volcengine Maven repository declared in `settings.gradle.kts`.
+
 ## Build
+
+For testing, a debug build:
 
 ```bash
 ./gradlew :app:assembleDebug
 ```
 
-The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. A release build needs its own
-signing configuration.
+The APK is written to `app/build/outputs/apk/debug/app-debug.apk`, signed with the debug key, ready
+to install on a headset or the emulator.
+
+For release:
+
+```bash
+./gradlew assembleRelease
+```
+
+This produces an unsigned APK, `app/build/outputs/apk/release/app-release-unsigned.apk`. The project
+has no release signing configuration: PICO signs the APK when the app is published.
 
 ## Project Structure
 
